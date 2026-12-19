@@ -19,9 +19,9 @@
 </h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nishanthsr742007&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/nishanthsr742007?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub Followers"/>
-  <img src="https://img.shields.io/github/stars/nishanthsr742007?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=nishanthsr747&label=PROFILE+VIEWS&color=EF93C4&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/nishanthsr747?label=FOLLOWERS&style=for-the-badge&color=F8BBD0&labelColor=1a1b27" alt="GitHub Followers"/>
+  <img src="https://img.shields.io/github/stars/nishanthsr747?label=TOTAL%20STARS&style=for-the-badge&color=FF69B4&labelColor=1a1b27" alt="GitHub Stars"/>
 </p>
 
 ---
@@ -55,7 +55,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/nishanthsr742007.png" width="200" alt="Nishanth GitHub Avatar" style="border-radius:50%;"/>
+<img src="https://github.com/nishanthsr747.png" width="200" alt="Nishanth GitHub Avatar" style="border-radius:50%;"/>
 
 <br/>
 
@@ -116,21 +116,21 @@ Cybersecurity Enthusiast
 <h2 align="center">📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=nishanthsr742007&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=nishanthsr747&show_icons=true&hide_border=true&title_color=FF69B4&icon_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="GitHub Stats"/>
 
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nishanthsr742007&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&v=2" alt="Top Languages"/>
+  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nishanthsr747&layout=compact&hide_border=true&title_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&v=2" alt="Top Languages"/>
 </p>
 
 <h3 align="center">🔥 GitHub Contribution Streak</h3>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=nishanthsr742007&theme=rose&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
+  <img width="70%" src="https://streak-stats.demolab.com?user=nishanthsr747&theme=rose&hide_border=true&background=0D1117&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0" alt="GitHub Streak"/>
 </p>
 
 <h3 align="center">📈 Contribution Activity</h3>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishanthsr742007&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
+  <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=nishanthsr747&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Graph"/>
 </p>
 
 ---
@@ -142,7 +142,7 @@ Cybersecurity Enthusiast
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/nishanthsr742007/nishanthsr07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+  <img src="https://raw.githubusercontent.com/nishanthsr747/nishanthsr07/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 </p>
 
 <!--
